@@ -11,6 +11,7 @@ pip install web3 pandas matplotlib seaborn numpy requests
 ## Setup Instructions
 
 1. **Get the Contract Address**: Replace `0xcFD2f5FAF6D92D963238E74321325A90BA67fCA3` in the script with the actual applXTZ contract address.
+
 1.1 **Add RPC URL**: Replace `RPC_URL` in the data_collector.py script with the actual RPC. 
 
 2. **Run the Analysis**:
